@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="nb">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mathelp R1 Del 2</title>
+    <meta
+      name="description"
+      content="Fullt lokalt mattehjelpehefte for R1 del 2 med KaTeX, søk, tema-faner og GeoGebra-hjelp."
+    >
+    <link rel="stylesheet" href="vendor/katex/dist/katex.min.css">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Mathelp</p>
+          <h1>R1 mattehjelpehefte for del 2</h1>
+          <p class="hero-text">
+            Offline oppslagsverk for regler, steg-for-steg-løsninger, vanlige feil,
+            GeoGebra-kommandoer og Python-tolkning.
+          </p>
+        </div>
+        <div class="hero-status">
+          <div class="status-card">
+            <strong>Lokalt</strong>
+            <span>Ingen nett, ingen backend, ingen build.</span>
+          </div>
+          <div class="status-card">
+            <strong>Formler</strong>
+            <span>Rendres med lokalt lagret KaTeX.</span>
+          </div>
+          <div class="status-card">
+            <strong>Bruk</strong>
+            <span>Bytt faner, søk, og slå på rå TeX ved behov.</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="toolbar" aria-label="Søk og visning">
+        <label class="search-field" for="searchInput">
+          <span>Søk i temaer, formler og kommandoer</span>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="Prøv for eksempel: sqrt, ln, grenseverdi, Root, halveringsmetoden"
+            autocomplete="off"
+          >
+        </label>
+
+        <label class="toggle">
+          <input id="showTexToggle" type="checkbox">
+          <span>Vis TeX-kode</span>
+        </label>
+      </div>
+
+      <nav id="tabBar" class="tab-bar" aria-label="Hovedtemaer" role="tablist"></nav>
+
+      <section id="resultsSummary" class="results-summary" aria-live="polite"></section>
+
+      <main id="content" class="content" tabindex="-1"></main>
+    </div>
+
+    <noscript>
+      <div class="noscript-note">
+        JavaScript må være slått på for å vise hjelpeheftet og rendere formlene.
+      </div>
+    </noscript>
+
+    <script src="vendor/katex/dist/katex.min.js"></script>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
